@@ -1,16 +1,9 @@
-<p align="center">
-  <img
-    src="./assets/lf-red-dragon-banner.png"
-    width="100%"
-    alt="Luvin Fernandes - LF Red Dragon Cybersecurity Banner"
-  />
-</p>
 # 🐉 Luvin Fernandes
 
 ### `Aspiring Red Team Operator | Penetration Tester | Bug Bounty Researcher`
 
 <p align="center">
-  <img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="LF Kali Dragon Cybersecurity Banner"/>
+  <img  src="./assets/lf-red-dragon-banner.png" width="100%" alt="LF Kali Dragon Cybersecurity Banner"/>
 </p>
 
 <p align="center">

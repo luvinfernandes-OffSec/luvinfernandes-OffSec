@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="./assets/lf-red-dragon-banner.png"
+    width="100%"
+    alt="Luvin Fernandes - LF Red Dragon Cybersecurity Banner"
+  />
+</p>
 # 🐉 Luvin Fernandes
 
 ### `Aspiring Red Team Operator | Penetration Tester | Bug Bounty Researcher`
@@ -74,7 +81,6 @@ Aspiring Red Team Operator
 
 <p>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
 </p>
 
@@ -89,17 +95,6 @@ Aspiring Red Team Operator
   <img src="https://img.shields.io/badge/Hashcat-222222?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/John_the_Ripper-444444?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hydra-8B0000?style=for-the-badge"/>
-</p>
-
-### Development & Scripting
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 ---
@@ -244,7 +239,7 @@ I'm always interested in connecting with cybersecurity professionals, penetratio
 <p align="center">
   <a href="https://linkedin.com/in/luvin-fernandes-0a714932b/">LinkedIn</a> •
   <a href="https://tryhackme.com/p/darkdehybrid066">TryHackMe</a> •
-  <a href="mailto:luvinfernandes26@gmail.com">Email</a>
+  <a href="mailto:darkhybrid066@gmail.com">Email</a>
 </p>
 
 <p align="center">

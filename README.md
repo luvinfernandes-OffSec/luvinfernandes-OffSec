@@ -7,9 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/luvin-fernandes-0a714932b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
   <a href="https://tryhackme.com/p/darkdehybrid066">
     <img src="https://img.shields.io/badge/TryHackMe-Profile-C11111?style=for-the-badge&logo=tryhackme" />
   </a>
@@ -217,9 +214,8 @@ I'm interested in working with security teams, learning from experienced profess
 I'm always interested in connecting with cybersecurity professionals, penetration testers, bug bounty researchers and security enthusiasts.
 
 <p align="center">
-  <a href="https://linkedin.com/in/luvin-fernandes-0a714932b/">LinkedIn</a> •
   <a href="https://tryhackme.com/p/darkdehybrid066">TryHackMe</a> •
-  <a href="mailto:darkhybrid066@gmail.com">Email</a>
+  <a href="mailto:luvinfernandes26@gmail.com">Email</a>
 </p>
 
 <p align="center">

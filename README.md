@@ -197,19 +197,6 @@ My previous experience has helped me develop practical knowledge of IT infrastru
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=luvinfernandes-OffSec&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=luvinfernandes-OffSec&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luvinfernandes-OffSec&layout=compact&theme=radical&hide_border=true" />
-</p>
-
----
-
 ## 🚀 Career Objective
 
 I'm actively working towards opportunities in:
